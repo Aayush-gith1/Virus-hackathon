@@ -1,0 +1,17 @@
+{
+  "name": "system-file-tool",
+  "version": "1.0.0",
+  "description": "System information reporter with configurable-root CRUD operations. Built for Thunder Hackathon 3.0.",
+  "main": "app.js",
+  "bin": {
+    "system-file-tool": "app.js"
+  },
+  "scripts": {
+    "sysinfo": "node app.js sysinfo",
+    "sysinfo:json": "node app.js sysinfo --json"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "license": "MIT"
+}
